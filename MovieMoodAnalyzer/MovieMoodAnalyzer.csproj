@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Emgu.CV" Version="4.12.0.5764" />
+    <PackageReference Include="Emgu.CV.runtime.windows" Version="4.12.0.5764" />
+  </ItemGroup>
+	<ItemGroup>
+		<Resource Include="Images\energy.png" />
+		<Resource Include="Images\happy.png" />
+		<Resource Include="Images\dark.png" />
+		<Resource Include="Images\sad.png" />
+		<Resource Include="Images\neutral.png" />
+	</ItemGroup>
+
+</Project>
